@@ -31,7 +31,7 @@ export const REALIZATIONS: Realization[] = [
     logo: '/logos/suntago.svg',
     title: 'Zbiorniki techniczne dla największego zadaszonego parku wodnego w Europie',
     summary:
-      'Suntago to największy zadaszony park wodny w Europie z wodními atrakcjami, strefami relaksu i saunami. Dostarczyliśmy zbiornik przeciwpożarowy 20 m³ oraz dwa zbiorniki na substancje chemiczne 3000 l ze stali kwasoodpornej do infrastruktury technicznej obiektu.',
+      'Suntago to największy zadaszony park wodny w Europie z wodnymi atrakcjami, strefami relaksu i saunami. Dostarczyliśmy zbiornik przeciwpożarowy 20 m³ oraz dwa zbiorniki na substancje chemiczne 3000 l ze stali kwasoodpornej do infrastruktury technicznej obiektu.',
     productSkus: ['ZPPOZ-20', 'ZCH-3000', 'ZCH-3000'],
     capacityLiters: 26000,
     deliveredAt: '2026-12',
