@@ -25,6 +25,19 @@ export type Realization = {
 /** Every realization, newest first. A new entry here is a new page and a new logo. */
 export const REALIZATIONS: Realization[] = [
   {
+    slug: 'suntago',
+    customerName: 'Suntago',
+    customerUrl: 'https://suntago.com/',
+    logo: '/logos/suntago.svg',
+    title: 'Zbiorniki technologiczne dla największego krytego parku wodnego w Europie',
+    summary:
+      'Suntago to największy kryty park wodny w Europie z trzema strefami: Jungle FUN, Tropical SPA i Saunaria. Dostarczyliśmy zbiornik przeciwpożarowy 20 m³ oraz dwa zbiorniki kwasoodporne 3000 l do systemu uzdatniania wody basenowej.',
+    productSkus: ['ZPPOZ-20', 'ZCH-3000', 'ZCH-3000'],
+    capacityLiters: 26000,
+    deliveredAt: '2026-12',
+    photos: [],
+  },
+  {
     slug: 'viessmann',
     customerName: 'Viessmann',
     customerUrl: 'https://www.viessmann.pl/',
