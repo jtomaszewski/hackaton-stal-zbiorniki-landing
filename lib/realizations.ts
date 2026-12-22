@@ -109,9 +109,9 @@ export const REALIZATIONS: Realization[] = [
     logo: '/logos/erbud.svg',
     title: 'Zbiornik na olej napędowy dla zaplecza budowy',
     summary:
-      'Erbud realizuje inwestycje budowlane i energetyczne w Polsce i Europie Zachodniej. Dostarczyliśmy naziemny zbiornik dwupłaszczowy na olej napędowy 5000 l do tankowania sprzętu na zapleczu budowy.',
+      'Erbud realizuje inwestycje budowlane i energetyczne w Polsce i Europie Zachodniej. Dostarczyliśmy naziemny zbiornik dwupłaszczowy na olej napędowy 5200 l do tankowania sprzętu na zapleczu budowy.',
     productSkus: ['ZDP-5000'],
-    capacityLiters: 5000,
+    capacityLiters: 5200,
     deliveredAt: '2025-04',
     photos: [],
   },
@@ -174,9 +174,9 @@ export const REALIZATIONS: Realization[] = [
     logo: '/logos/mdi-energia.svg',
     title: 'Paliwo dla zaplecza budowy farmy fotowoltaicznej',
     summary:
-      'MDI Energia buduje farmy fotowoltaiczne, wiatrowe i instalacje biomasowe. Dostarczyliśmy naziemny zbiornik dwupłaszczowy 5000 l i podziemny zbiornik 10 000 l na olej napędowy dla zaplecza budowy.',
+      'MDI Energia buduje farmy fotowoltaiczne, wiatrowe i instalacje biomasowe. Dostarczyliśmy naziemny zbiornik dwupłaszczowy 5200 l i podziemny zbiornik 10 000 l na olej napędowy dla zaplecza budowy.',
     productSkus: ['ZDP-5000', 'ZDP-10000-PZ'],
-    capacityLiters: 15000,
+    capacityLiters: 15200,
     deliveredAt: '2024-03',
     photos: [],
   },
